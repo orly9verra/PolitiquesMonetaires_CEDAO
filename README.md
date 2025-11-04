@@ -18,4 +18,4 @@ tive entre les deux méthodes de normalisation permet d’évaluer la robustesse
  des données, avant et après la mise en application de cette réglémentation pruden
 tielle (2010) serait une aurait permis de sortir l’effet propre à la réglémentation. Il
  serait important aussi de mieux analyser les déterminants de la liquidité générale
- qui contribue à hauteur de 43% à la protection des épargnants
+ qui contribue à hauteur de 43% à la protection des épargnants. 
